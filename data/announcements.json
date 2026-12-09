@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:38:15.450385+08:00",
+  "updatedAt": "2026-12-09T20:36:14.005532+08:00",
   "calendar": {
     "title": "楊梅四維親子館 · 115年12月活動行事曆 ☄️📅",
     "year": 115,
@@ -7,12 +7,8 @@
     "greeting": "各位大朋友、小朋友們好 ! 👋🏻\n四維親子館 12 月份活動行事曆出爐囉 ! 歡迎各位家長帶著寶貝一同入館遊憩、參與活動 🥳",
     "images": [
       {
-        "url": "https://babycarems.tycg.gov.tw/files/PC/NEWS/e8326248-8b00-429e-ab9d-baa1665cba5a/4fe9afa0.jpg",
+        "url": "https://babycarems.tycg.gov.tw/files/PC/NEWS/e8326248-8b00-429e-ab9d-baa1665cba5a/image.jpeg",
         "alt": "12月份活動行事曆 (課表 1)"
-      },
-      {
-        "url": "https://babycarems.tycg.gov.tw/files/PC/NEWS/e8326248-8b00-429e-ab9d-baa1665cba5a/e0d6fef4.jpg",
-        "alt": "12月份活動行事曆 (課表 2)"
       }
     ],
     "activities": [
@@ -99,7 +95,7 @@
   ],
   "closureSync": {
     "status": "error",
-    "checkedAt": "2026-12-09T08:38:16.868801+08:00",
+    "checkedAt": "2026-12-09T20:36:15.199103+08:00",
     "lastSuccessAt": "2026-11-19T05:47:28.635865+08:00",
     "pageUrl": "https://www.facebook.com/61570213655087"
   }
