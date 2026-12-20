@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:14:55.426421+08:00",
+  "updatedAt": "2026-12-21T06:14:43.149835+08:00",
   "calendar": {
     "title": "楊梅四維親子館 · 115年12月活動行事曆 ☄️📅",
     "year": 115,
@@ -81,26 +81,27 @@
   },
   "closures": [
     {
-      "id": "pfbid02L8nst3pNZpM2tYbzb5f77uzPtX8m7CE9M7DgPB9HVooER1odYGLeSaPtj6MFhYRFl",
+      "id": "pfbid0Dkv6539s5Q8Udf6dYxFRYswXf72em9T7qeux3bJYwApSq8ZZzWeyNkWZ6qWE2qLfl",
       "author": "楊梅四維親子館",
       "authorTag": "官方公開貼文",
-      "date": "擷取時顯示：14小時",
+      "date": "擷取時顯示：10小時",
       "badgeType": "notice",
       "badgeText": "📢 休館與服務異動",
-      "title": "📣 【楊梅四維親子館 • 11月份休館公告】🪧💡",
-      "fullContent": "📣 【楊梅四維親子館 • 11月份休館公告】🪧💡\n\n📍11/25 (三) 親子館共識營休館\n📍11/28 (六) 投票日休館\n\n煩請家長留意，不要白跑一趟囉!❤️\n造成不便敬請見諒🙇🏻‍♀️\n如有疑問請洽楊梅四維親子館03-4822207",
+      "title": "📣 【楊梅四維親子館 • 12月份休館公告】🪧💡",
+      "fullContent": "📣 【楊梅四維親子館 • 12月份休館公告】🪧💡\n\n📍12/25 (五) 行憲紀念日休館\n📍12/31 (四) 消毒日休館\n\n煩請家長留意，不要白跑一趟囉!❤️\n造成不便敬請見諒🙇🏻‍♀️\n如有疑問請洽楊梅四維親子館03-4822207",
       "highlights": [
-        "📍11/25 (三) 親子館共識營休館",
-        "📍11/28 (六) 投票日休館",
+        "📍12/25 (五) 行憲紀念日休館",
+        "📍12/31 (四) 消毒日休館",
         "煩請家長留意，不要白跑一趟囉!❤️"
       ],
-      "link": "https://www.facebook.com/ymswpcc/posts/pfbid02L8nst3pNZpM2tYbzb5f77uzPtX8m7CE9M7DgPB9HVooER1odYGLeSaPtj6MFhYRFl"
+      "link": "https://www.facebook.com/ymswpcc/posts/pfbid0Dkv6539s5Q8Udf6dYxFRYswXf72em9T7qeux3bJYwApSq8ZZzWeyNkWZ6qWE2qLfl"
     }
   ],
   "closureSync": {
-    "status": "error",
-    "checkedAt": "2026-12-21T02:14:56.946513+08:00",
-    "lastSuccessAt": "2026-11-19T05:47:28.635865+08:00",
-    "pageUrl": "https://www.facebook.com/61570213655087"
+    "status": "ok",
+    "checkedAt": "2026-12-21T06:14:44.471559+08:00",
+    "lastSuccessAt": "2026-12-21T06:14:44.471559+08:00",
+    "pageUrl": "https://www.facebook.com/61570213655087",
+    "source": "public-page"
   }
 }
