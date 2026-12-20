@@ -12,6 +12,42 @@ spec.loader.exec_module(updater)
 
 
 class CalendarTests(unittest.TestCase):
+    def fetch_december_calendar(self, **fields):
+        item = {'info_title': '楊梅四維親子館 115年12月活動行事曆', **fields}
+        payload = {'data': {'list': [item]}}
+        with patch.object(updater.urllib.request, 'urlopen', return_value=io.BytesIO(json.dumps(payload).encode())):
+            return updater.fetch_monthly_calendar_from_api(115, 12)
+
+    def test_extracts_public_calendar_images_before_pic_loc(self):
+        path = 'PC/NEWS/e8326248-8b00-429e-ab9d-baa1665cba5a'
+        first = f'https://babycare.tycg.gov.tw/files/{path}/4fe9afa0.jpg'
+        second = f'https://babycare.tycg.gov.tw/files/{path}/e0d6fef4.jpg'
+        calendar = self.fetch_december_calendar(
+            info_cont=f'&lt;img src=&quot;{first}&quot;&gt;<img src="{second}">',
+            pic_loc=f'{path}/image.jpeg',
+        )
+        self.assertEqual(calendar['images'], [
+            {'url': first, 'alt': '12月份活動行事曆 (課表 1)'},
+            {'url': second, 'alt': '12月份活動行事曆 (課表 2)'},
+        ])
+
+    def test_normalizes_legacy_domain_before_deduplicating_in_source_order(self):
+        public_files = 'https://babycare.tycg.gov.tw/files/PC/NEWS/example/'
+        first = f'{public_files}calendar.jpeg'
+        second = f'{public_files}notes.png'
+        calendar = self.fetch_december_calendar(info_cont=(
+            '<img src="HTTP://BABYCAREMS.TYCG.GOV.TW/files/PC/NEWS/example/calendar.jpeg">'
+            f'<img src="{second}"><img src="{first}">'
+        ))
+        self.assertEqual([image['url'] for image in calendar['images']], [first, second])
+
+    def test_uses_trimmed_pic_loc_on_public_domain_as_fallback(self):
+        calendar = self.fetch_december_calendar(pic_loc='  PC/NEWS/example/image.jpeg\n')
+        self.assertEqual(calendar['images'], [
+            {'url': 'https://babycare.tycg.gov.tw/files/PC/NEWS/example/image.jpeg',
+             'alt': '12月份活動行事曆 (課表 1)'},
+        ])
+
     def test_select_current_year_and_month_instead_of_first_calendar(self):
         def item(year, month):
             return {'info_title': f'楊梅四維親子館 {year}年{month}月活動行事曆',

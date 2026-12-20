@@ -1,4 +1,4 @@
-const CACHE_NAME = 'parenting-prefiller-v21';
+const CACHE_NAME = 'parenting-prefiller-v22';
 const ASSETS = [
   './',
   './index.html',

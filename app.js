@@ -332,12 +332,15 @@ function renderCalendarModal(calendarData) {
 
   // Render Calendar Images
   if (imagesContainer && Array.isArray(calendarData.images)) {
-    imagesContainer.innerHTML = calendarData.images.map(img => `
-      <a href="${img.url}" target="_blank" rel="noopener noreferrer" class="calendar-img-link" title="點擊檢視高畫質大圖">
-        <img src="${img.url}" alt="${img.alt || '活動行事曆'}" class="calendar-full-img" loading="lazy">
-        <span class="img-zoom-tip">🔍 點擊開新分頁看原圖</span>
-      </a>
-    `).join('');
+    imagesContainer.innerHTML = calendarData.images.map(img => {
+      const url = String(img.url).replace(/^https?:\/\/babycarems\.tycg\.gov\.tw\//i, 'https://babycare.tycg.gov.tw/');
+      return `
+        <a href="${url}" target="_blank" rel="noopener noreferrer" class="calendar-img-link" title="點擊檢視高畫質大圖">
+          <img src="${url}" alt="${img.alt || '活動行事曆'}" class="calendar-full-img" loading="lazy">
+          <span class="img-zoom-tip">🔍 點擊開新分頁看原圖</span>
+        </a>
+      `;
+    }).join('');
   }
 
   // Render Announcement Text Box

@@ -86,22 +86,26 @@ def fetch_monthly_calendar_from_api(minguo_year, month):
                 title = raw_title if raw_title else f"楊梅四維親子館 • {actual_year}年{actual_month}月份活動行事曆 ☄️📅"
                 cont_str = html.unescape(target_item.get("info_cont", ""))
                 
-                # Extract image URLs from cont_str
-                found_images = re.findall(
-                    r'https://babycarems\.tycg\.gov\.tw/files/PC/NEWS/[a-zA-Z0-9\-]+/[a-zA-Z0-9\._]+\.(?:jpg|jpeg|png)',
+                public_origin = "https://babycare.tycg.gov.tw"
+                found_image_paths = re.findall(
+                    r'https?://babycare(?:ms)?\.tycg\.gov\.tw'
+                    r'(/files/PC/NEWS/[a-zA-Z0-9\-]+/[a-zA-Z0-9\._]+\.(?:jpe?g|png))',
                     cont_str,
                     re.IGNORECASE
                 )
                 
-                # Deduplicate while preserving order
+                # Normalize URLs before deduplicating so both domains share one entry.
                 unique_images = []
-                for img in found_images:
-                    if img not in unique_images:
-                        unique_images.append(img)
+                for path in found_image_paths:
+                    url = public_origin + path
+                    if url not in unique_images:
+                        unique_images.append(url)
                 
                 # Fallback to pic_loc if no content images found
-                if not unique_images and target_item.get("pic_loc"):
-                    unique_images = [f"https://babycarems.tycg.gov.tw/files/{target_item.get('pic_loc')}"]
+                if not unique_images:
+                    pic_loc = (target_item.get("pic_loc") or "").strip()
+                    if pic_loc:
+                        unique_images = [f"{public_origin}/files/{pic_loc}"]
                 
                 if unique_images:
                     images_list = [
