@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:57:30.874295+08:00",
+  "updatedAt": "2026-12-21T16:44:27.043838+08:00",
   "calendar": {
     "title": "楊梅四維親子館 · 115年12月活動行事曆 ☄️📅",
     "year": 115,
@@ -81,10 +81,10 @@
   },
   "closures": [
     {
-      "id": "pfbid0Dkv6539s5Q8Udf6dYxFRYswXf72em9T7qeux3bJYwApSq8ZZzWeyNkWZ6qWE2qLfl",
+      "id": "pfbid02HcMoFi5gvoBCX2sfkDG6rePeFn98TGPbupzvxMCqH5p4PGXjYUag7pj1Sh4PFkbQl",
       "author": "楊梅四維親子館",
       "authorTag": "官方公開貼文",
-      "date": "擷取時顯示：13小時",
+      "date": "擷取時顯示：20小時",
       "badgeType": "notice",
       "badgeText": "📢 休館與服務異動",
       "title": "📣 【楊梅四維親子館 • 12月份休館公告】🪧💡",
@@ -94,13 +94,13 @@
         "📍12/31 (四) 消毒日休館",
         "煩請家長留意，不要白跑一趟囉!❤️"
       ],
-      "link": "https://www.facebook.com/ymswpcc/posts/pfbid0Dkv6539s5Q8Udf6dYxFRYswXf72em9T7qeux3bJYwApSq8ZZzWeyNkWZ6qWE2qLfl"
+      "link": "https://www.facebook.com/ymswpcc/posts/pfbid02HcMoFi5gvoBCX2sfkDG6rePeFn98TGPbupzvxMCqH5p4PGXjYUag7pj1Sh4PFkbQl"
     }
   ],
   "closureSync": {
     "status": "ok",
-    "checkedAt": "2026-12-21T09:57:32.083202+08:00",
-    "lastSuccessAt": "2026-12-21T09:57:32.083202+08:00",
+    "checkedAt": "2026-12-21T16:44:28.361725+08:00",
+    "lastSuccessAt": "2026-12-21T16:44:28.361725+08:00",
     "pageUrl": "https://www.facebook.com/61570213655087",
     "source": "public-page"
   }
